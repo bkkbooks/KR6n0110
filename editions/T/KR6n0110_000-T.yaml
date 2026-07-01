@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0110/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 王法正理論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1615.xml
+    old_id: T31n1615
+hash: sha256:3d8604d7918e7788ff122f0b7870622690c9786561191d864f01a0883121f7d9

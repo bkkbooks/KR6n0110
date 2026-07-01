@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6n0110/T/v1
+canonical_location: https://kanripo.org/bkk/KR6n0110/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 王法正理論
+  identifiers:
+    krp: KR6n0110
+    cbeta: T31n1615
+    cbeta_old_id: T31n1615
+    authorityid: CA0003288
+    json_key: T1615
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T31/T31n1615.xml
+    old_id: T31n1615
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0110_000-T.yaml, hash: 'sha256:3d8604d7918e7788ff122f0b7870622690c9786561191d864f01a0883121f7d9'}
+  - {seq: 1, filename: KR6n0110_001-T.yaml, hash: 'sha256:43d5da3aacda190ccdc839db985342d4f01314285f1bb407de42b07b758cb24c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0110_000-T.markers.yaml, hash: 'sha256:6f6e263dd39f495fa7d220d38e2df4c8a1b8c533f36dd511d5684499624e1618'}
+  - {seq: 1, role: markers, filename: assets/KR6n0110_001-T.markers.yaml, hash: 'sha256:266f1fde12a8aa6a7befedd5672f0d1f4975680ff6ba1ede8e6df4e09e76d069'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0110_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7114
+  label: 王法正理論
+  type: juan
+  level: 1
+hash: sha256:7e344ba2dac999168d5721b971865a5a9e0de3d66ed4f49129ccddab0edcbd90
