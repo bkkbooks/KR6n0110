@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0110_000.yaml, hash: 'sha256:3d8604d7918e7788ff122f0b7870622690c9786561191d864f01a0883121f7d9'}
-  - {seq: 1, filename: KR6n0110_001.yaml, hash: 'sha256:e9090c446ae0e1995b03aba3960eae136d5e81bd811c45e13d3b87d3f459e587'}
+  - {seq: 1, filename: KR6n0110_001.yaml, hash: 'sha256:43d5da3aacda190ccdc839db985342d4f01314285f1bb407de42b07b758cb24c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6n0110_001.markers.yaml, hash: 'sha256:79b81d5bd0e8ea1585c19771a633147232639675902e6a842da9e3bfe70997f7'}
+  - {seq: 0, role: markers, filename: assets/KR6n0110_000.markers.yaml, hash: 'sha256:c83b7502292a5709942107386506d54b2f4e19ad53251c4b10e51bc64765f640'}
+  - {seq: 1, role: markers, filename: assets/KR6n0110_001.markers.yaml, hash: 'sha256:64fa3fec973e1daaf6d74e5f60576140afa85a7acc28e1c0ac6e4f6ebc99596d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 王法正理論
   type: juan
   level: 1
-hash: sha256:ba4893436e28a92ea4d9800b014a383497f60b5b329636bb4fac8b66bce9456f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:febab6b97ed7ac944e3a3626a62a9508f6fdc660339dd9af86614287f5a29973
