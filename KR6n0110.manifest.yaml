@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0110/v1
 canonical_location: https://kanripo.org/bkk/KR6n0110/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 王法正理論
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0110_000.yaml, hash: 'sha256:3d8604d7918e7788ff122f0b7870622690c9786561191d864f01a0883121f7d9'}
-  - {seq: 1, filename: KR6n0110_001.yaml, hash: 'sha256:43d5da3aacda190ccdc839db985342d4f01314285f1bb407de42b07b758cb24c'}
+  - {seq: 1, filename: KR6n0110_001.yaml, hash: 'sha256:a2ed1d84030b09f41b489dd2a4aee5886865752959f03cbdbbc2004b37f1cfe5'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0110_000.markers.yaml, hash: 'sha256:c83b7502292a5709942107386506d54b2f4e19ad53251c4b10e51bc64765f640'}
-  - {seq: 1, role: markers, filename: assets/KR6n0110_001.markers.yaml, hash: 'sha256:64fa3fec973e1daaf6d74e5f60576140afa85a7acc28e1c0ac6e4f6ebc99596d'}
+  - {seq: 1, role: markers, filename: assets/KR6n0110_001.markers.yaml, hash: 'sha256:c2e2c77c8456a908fd320a8a0a9e93c0dc3e61b8e85fa9cca3ea4136451cc567'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 王法正理論
   type: juan
   level: 1
-hash: sha256:febab6b97ed7ac944e3a3626a62a9508f6fdc660339dd9af86614287f5a29973
+hash: sha256:7b531978b478683fa3e9db81f21cec58a8587e862eed784e9c05d455ca75bd1b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
